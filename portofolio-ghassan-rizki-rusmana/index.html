@@ -413,7 +413,7 @@
             Saya adalah mahasiswa aktif Teknik Informatika di <strong style="color: var(--text);">PRADITA UNIVERSITY</strong>. Saya memiliki minat dalam pengembangan web dan game app.
           </p>
           <p class="text-sm leading-relaxed" style="color: var(--muted);">
-            Fokus utama saya adalah membangun sistem informasi berbasis web secara menyeluruh—mulai dari perancangan skema basis data relasional (MySQL &amp; Cloud DB), logika server yang aman, hingga antarmuka pengguna modern yang responsif di desktop maupun perangkat mobile.
+            Fokus utama saya adalah membangun sistem informasi berbasis web secara menyeluruh—mulai dari perancangan skema basis data relasional (MySQL), logika server yang aman, hingga antarmuka pengguna modern yang responsif di desktop maupun perangkat mobile.
           </p>
         </div>
 
@@ -432,7 +432,6 @@
                 <span class="tag">TypeScript</span>
                 <span class="tag">React</span>
                 <span class="tag">Next.js</span>
-                <span class="tag">Tailwind CSS</span>
               </div>
             </div>
 
@@ -447,8 +446,6 @@
                 <span class="tag">PHP 8 (PDO)</span>
                 <span class="tag">Node.js</span>
                 <span class="tag">MySQL</span>
-                <span class="tag">TiDB Cloud</span>
-                <span class="tag">REST API</span>
               </div>
             </div>
 
@@ -460,12 +457,10 @@
                 <span class="tag gold">Workflow</span>
               </h3>
               <div class="flex flex-wrap gap-1.5">
-                <span class="tag">Git</span>
                 <span class="tag">GitHub</span>
                 <span class="tag">Figma</span>
                 <span class="tag">Vercel</span>
-                <span class="tag">XAMPP / Laragon</span>
-                <span class="tag">Jest</span>
+                <span class="tag">XAMPP</span>
               </div>
             </div>
           </div>
@@ -594,7 +589,7 @@
           </div>
 
           <div class="rs-card p-6 space-y-3">
-            <h2 class="font-display font-bold text-base">Teknologi &amp; Tools</h2>
+            <h2 id="detail-tech-heading" class="font-display font-bold text-base">Teknologi &amp; Tools</h2>
             <div id="detail-tech-tags" class="flex flex-wrap gap-1.5"></div>
           </div>
         </aside>
@@ -823,6 +818,10 @@
       document.getElementById('detail-features-heading').textContent = isKewarganegaraan
         ? 'Poin Utama'
         : 'Fitur & Poin Utama';
+
+      document.getElementById('detail-tech-heading').textContent = isKewarganegaraan
+        ? 'Fokus'
+        : 'Teknologi & Tools';
 
       const tabFeatures = document.getElementById('detail-tab-features');
       if (tabFeatures) {
