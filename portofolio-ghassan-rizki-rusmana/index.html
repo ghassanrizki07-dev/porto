@@ -331,9 +331,9 @@
       </a>
 
       <nav class="flex items-center gap-4 sm:gap-7 text-xs sm:text-sm">
-        <a href="#proyek" onclick="navigateToSection(event, 'proyek')" class="rs-nav-link active" id="nav-proyek">Proyek</a>
+        <a href="#tentang" onclick="navigateToSection(event, 'tentang')" class="rs-nav-link active" id="nav-tentang">Tentang</a>
+        <a href="#proyek" onclick="navigateToSection(event, 'proyek')" class="rs-nav-link" id="nav-proyek">Proyek</a>
         <a href="#pengalaman" onclick="navigateToSection(event, 'pengalaman')" class="rs-nav-link" id="nav-pengalaman">Pengalaman</a>
-        <a href="#tentang" onclick="navigateToSection(event, 'tentang')" class="rs-nav-link" id="nav-tentang">Tentang</a>
         <a href="#kontak" onclick="navigateToSection(event, 'kontak')" class="rs-nav-link" id="nav-kontak">Kontak</a>
         <span class="rs-avatar hidden sm:inline-grid" title="Ghassan Rizki Rusmana">G</span>
       </nav>
@@ -341,7 +341,7 @@
   </header>
 
   <!-- ========================================================================
-       [BLOK 3] TAMPILAN UTAMA (BERANDA: HERO, PROYEK, PENGALAMAN, TENTANG, KONTAK)
+       [BLOK 3] TAMPILAN UTAMA (BERANDA: HERO, TENTANG, PROYEK, PENGALAMAN, KONTAK)
        ======================================================================== -->
   <main id="home-view" class="view-panel">
     <!-- 3A. HERO SECTION (IDENTITAS GHASSAN RIZKI RUSMANA + FOTO PROFIL) -->
@@ -403,100 +403,7 @@
       </div>
     </section>
 
-    <!-- 3B. KATALOG PROYEK (GAYA .song-grid & .song-card RHYTHMSHOWCASE) -->
-    <section id="proyek" class="py-16 px-5 sm:px-8 border-b" style="border-color: var(--line);">
-      <div class="max-w-5xl mx-auto">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-          <div>
-            <p class="eyebrow">KATALOG KARYA</p>
-            <h2 class="font-display font-bold text-2xl sm:text-3xl mt-1">Proyek Pilihan</h2>
-          </div>
-
-          <!-- Filter Kategori Proyek -->
-          <div class="flex flex-wrap gap-2">
-            <button type="button" onclick="filterProjects('all')" data-cat="all" class="proj-filter-btn btn-rs-primary px-3.5 py-1.5 text-xs cursor-pointer">
-              Semua (4)
-            </button>
-            <button type="button" onclick="filterProjects('web')" data-cat="web" class="proj-filter-btn btn-rs-secondary px-3.5 py-1.5 text-xs cursor-pointer">
-              Web App (2)
-            </button>
-            <button type="button" onclick="filterProjects('game')" data-cat="game" class="proj-filter-btn btn-rs-secondary px-3.5 py-1.5 text-xs cursor-pointer">
-              Game App (1)
-            </button>
-            <button type="button" onclick="filterProjects('akademik')" data-cat="akademik" class="proj-filter-btn btn-rs-secondary px-3.5 py-1.5 text-xs cursor-pointer">
-              Riset &amp; Media (1)
-            </button>
-          </div>
-        </div>
-
-        <!-- Grid Kartu Proyek -->
-        <div id="project-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
-      </div>
-    </section>
-
-    <!-- 3C. PENGALAMAN NON-AKADEMIK -->
-    <section id="pengalaman" class="py-16 px-5 sm:px-8 border-b" style="border-color: var(--line);">
-      <div class="max-w-5xl mx-auto">
-        <div class="mb-8">
-          <h2 class="font-display font-bold text-2xl sm:text-3xl mt-1">Pengalaman Non-Akademik</h2>
-        </div>
-
-        <div class="rs-card overflow-hidden grid grid-cols-1 lg:grid-cols-12">
-  
-          <!-- Kolom Foto Dokumentasi -->
-          <div class="lg:col-span-6 relative bg-[#0a1929] border-b lg:border-b-0 lg:border-r" style="border-color: var(--line);">
-            <div onclick="openSingleLightbox('assets/upacara.jpeg', 'Pemimpin Upacara PKKMB & Perayaan HUT Kemerdekaan RI 17 Agustus 2026 — Pradita University')"
-                 class="w-full h-full min-h-[260px] sm:min-h-[320px] cursor-zoom-in relative group overflow-hidden">
-              <img
-                src="assets/upacara.jpeg"
-                alt="Pemimpin Upacara PKKMB dan HUT RI 17 Agustus 2026 di Pradita University"
-                class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.02]"
-              >
-              <span class="tag bright absolute bottom-3 right-3 backdrop-blur-sm">Klik untuk Perbesar ⤢</span>
-            </div>
-          </div>
-
-          <!-- Kolom Keterangan Pengalaman -->
-          <div class="lg:col-span-6 p-6 sm:p-8 flex flex-col justify-between space-y-5">
-            <div class="space-y-3">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="tag gold">PEMIMPIN UPACARA</span>
-                <span class="tag bright">PRADITA UNIVERSITY · 2026</span>
-              </div>
-
-              <h3 class="font-display font-bold text-xl sm:text-2xl leading-snug">
-                Pemimpin Upacara PKKMB &amp; Perayaan HUT RI 17 Agustus 2026
-              </h3>
-
-              <p class="text-xs sm:text-sm leading-relaxed" style="color: var(--muted);">
-                Dipercaya bertugas sebagai <strong style="color: var(--text);">Pemimpin Upacara</strong> di lingkungan <strong style="color: var(--text);">Pradita University</strong> pada dua agenda resmi kampus, yaitu kegiatan <strong style="color: var(--text);">PKKMB (Pengenalan Kehidupan Kampus bagi Mahasiswa Baru)</strong> serta upacara peringatan <strong style="color: var(--text);">Hari Ulang Tahun Kemerdekaan Republik Indonesia ke-81 pada 17 Agustus 2026</strong>.
-              </p>
-
-              <ul class="space-y-2 text-xs sm:text-sm pt-1" style="color: var(--muted);">
-                <li class="flex items-start gap-2.5">
-                  <span style="color: var(--green); font-weight: 700;">+</span>
-                  <span>Memimpin jalannya Upacara Ulang Tahun Indonesia 17 Agustus 2026 Sekaligus Upacara Pembukaan Dies Natalis</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span style="color: var(--green); font-weight: 700;">+</span>
-                  <span>Berkoordinasi langsung dengan tim paskibra, panitia pelaksana PKKMB</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="pt-3 border-t flex flex-wrap gap-1.5" style="border-color: var(--line);">
-              <span class="tag">Kepemimpinan</span>
-              <span class="tag">Kedisiplinan</span>
-              <span class="tag">Koordinasi Tim</span>
-              <span class="tag">PKKMB 2026</span>
-              <span class="tag">HUT RI 17 Agustus 2026</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3D. TENTANG SAYA & KEAHLIAN TEKNIS -->
+    <!-- 3B. TENTANG SAYA & KEAHLIAN TEKNIS (DI ATAS KATALOG KARYA) -->
     <section id="tentang" class="py-16 px-5 sm:px-8 border-b" style="border-color: var(--line);">
       <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
         <div class="md:col-span-6 space-y-4">
@@ -555,6 +462,99 @@
                 <span class="tag">Vercel</span>
                 <span class="tag">XAMPP</span>
               </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3C. KATALOG PROYEK (GAYA .song-grid & .song-card RHYTHMSHOWCASE) -->
+    <section id="proyek" class="py-16 px-5 sm:px-8 border-b" style="border-color: var(--line);">
+      <div class="max-w-5xl mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <p class="eyebrow">KATALOG KARYA</p>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl mt-1">Proyek Pilihan</h2>
+          </div>
+
+          <!-- Filter Kategori Proyek -->
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="filterProjects('all')" data-cat="all" class="proj-filter-btn btn-rs-primary px-3.5 py-1.5 text-xs cursor-pointer">
+              Semua (4)
+            </button>
+            <button type="button" onclick="filterProjects('web')" data-cat="web" class="proj-filter-btn btn-rs-secondary px-3.5 py-1.5 text-xs cursor-pointer">
+              Web App (2)
+            </button>
+            <button type="button" onclick="filterProjects('game')" data-cat="game" class="proj-filter-btn btn-rs-secondary px-3.5 py-1.5 text-xs cursor-pointer">
+              Game App (1)
+            </button>
+            <button type="button" onclick="filterProjects('akademik')" data-cat="akademik" class="proj-filter-btn btn-rs-secondary px-3.5 py-1.5 text-xs cursor-pointer">
+              Riset &amp; Media (1)
+            </button>
+          </div>
+        </div>
+
+        <!-- Grid Kartu Proyek -->
+        <div id="project-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 3D. PENGALAMAN NON-AKADEMIK -->
+    <section id="pengalaman" class="py-16 px-5 sm:px-8 border-b" style="border-color: var(--line);">
+      <div class="max-w-5xl mx-auto">
+        <div class="mb-8">
+          <p class="eyebrow">KEPEMIMPINAN &amp; ORGANISASI KAMPUS</p>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl mt-1">Pengalaman Non-Akademik</h2>
+        </div>
+
+        <div class="rs-card overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+          <!-- Kolom Foto Dokumentasi -->
+          <div class="lg:col-span-6 relative bg-[#0a1929] border-b lg:border-b-0 lg:border-r" style="border-color: var(--line);">
+            <div onclick="openSingleLightbox('assets/upacara.jpeg', 'Pemimpin Upacara PKKMB & Perayaan HUT Kemerdekaan RI 17 Agustus 2026 — Pradita University')"
+                 class="w-full h-full min-h-[260px] sm:min-h-[320px] cursor-zoom-in relative group overflow-hidden">
+              <img
+                src="assets/upacara.jpeg"
+                alt="Pemimpin Upacara PKKMB dan HUT RI 17 Agustus 2026 di Pradita University"
+                class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.02]"
+              >
+              <span class="tag bright absolute bottom-3 right-3 backdrop-blur-sm">Klik untuk Perbesar ⤢</span>
+            </div>
+          </div>
+
+          <!-- Kolom Keterangan Pengalaman -->
+          <div class="lg:col-span-6 p-6 sm:p-8 flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="tag gold">PEMIMPIN UPACARA</span>
+                <span class="tag bright">PRADITA UNIVERSITY · 2026</span>
+              </div>
+
+              <h3 class="font-display font-bold text-xl sm:text-2xl leading-snug">
+                Pemimpin Upacara PKKMB &amp; Perayaan HUT RI 17 Agustus 2026
+              </h3>
+
+              <p class="text-xs sm:text-sm leading-relaxed" style="color: var(--muted);">
+                Dipercaya bertugas sebagai <strong style="color: var(--text);">Pemimpin Upacara</strong> di lingkungan <strong style="color: var(--text);">Pradita University</strong> pada dua agenda resmi kampus, yaitu kegiatan <strong style="color: var(--text);">PKKMB (Pengenalan Kehidupan Kampus bagi Mahasiswa Baru)</strong> serta upacara peringatan <strong style="color: var(--text);">Hari Ulang Tahun Kemerdekaan Republik Indonesia ke-81 pada 17 Agustus 2026</strong>.
+              </p>
+
+              <ul class="space-y-2 text-xs sm:text-sm pt-1" style="color: var(--muted);">
+                <li class="flex items-start gap-2.5">
+                  <span style="color: var(--green); font-weight: 700;">+</span>
+                  <span>Memimpin jalannya barisan peserta dan tata urutan upacara resmi kampus dengan disiplin dan ketegasan</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span style="color: var(--green); font-weight: 700;">+</span>
+                  <span>Berkoordinasi langsung dengan tim paskibra, panitia pelaksana PKKMB, serta pimpinan universitas</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="pt-3 border-t flex flex-wrap gap-1.5" style="border-color: var(--line);">
+              <span class="tag">Kepemimpinan</span>
+              <span class="tag">Kedisiplinan</span>
+              <span class="tag">Koordinasi Tim</span>
+              <span class="tag">PKKMB 2026</span>
+              <span class="tag">HUT RI 17 Agustus 2026</span>
             </div>
           </div>
         </div>
@@ -702,9 +702,9 @@
         Ghassan Rizki Rusmana
       </a>
       <div class="flex items-center gap-5">
+        <a href="#tentang" onclick="navigateToSection(event, 'tentang')" class="hover:text-[#00c3ef]">Tentang</a>
         <a href="#proyek" onclick="navigateToSection(event, 'proyek')" class="hover:text-[#00c3ef]">Proyek</a>
         <a href="#pengalaman" onclick="navigateToSection(event, 'pengalaman')" class="hover:text-[#00c3ef]">Pengalaman</a>
-        <a href="#tentang" onclick="navigateToSection(event, 'tentang')" class="hover:text-[#00c3ef]">Tentang</a>
         <a href="#kontak" onclick="navigateToSection(event, 'kontak')" class="hover:text-[#00c3ef]">Kontak</a>
       </div>
       <span>© 2026 Ghassan Rizki Rusmana</span>
