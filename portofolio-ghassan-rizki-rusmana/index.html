@@ -415,10 +415,13 @@
           <!-- Filter Kategori Proyek -->
           <div class="flex flex-wrap gap-2">
             <button type="button" onclick="filterProjects('all')" data-cat="all" class="proj-filter-btn btn-rs-primary px-3.5 py-1.5 text-xs cursor-pointer">
-              Semua (3)
+              Semua (4)
             </button>
             <button type="button" onclick="filterProjects('web')" data-cat="web" class="proj-filter-btn btn-rs-secondary px-3.5 py-1.5 text-xs cursor-pointer">
               Web App (2)
+            </button>
+            <button type="button" onclick="filterProjects('game')" data-cat="game" class="proj-filter-btn btn-rs-secondary px-3.5 py-1.5 text-xs cursor-pointer">
+              Game App (1)
             </button>
             <button type="button" onclick="filterProjects('akademik')" data-cat="akademik" class="proj-filter-btn btn-rs-secondary px-3.5 py-1.5 text-xs cursor-pointer">
               Riset &amp; Media (1)
@@ -427,7 +430,7 @@
         </div>
 
         <!-- Grid Kartu Proyek -->
-        <div id="project-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        <div id="project-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
       </div>
     </section>
 
@@ -442,10 +445,10 @@
         <div class="rs-card overflow-hidden grid grid-cols-1 lg:grid-cols-12">
           <!-- Kolom Foto Dokumentasi -->
           <div class="lg:col-span-6 relative bg-[#0a1929] border-b lg:border-b-0 lg:border-r" style="border-color: var(--line);">
-            <div onclick="openSingleLightbox('assets/upacara.jpeg', 'Pemimpin Upacara PKKMB & Perayaan HUT Kemerdekaan RI 17 Agustus 2026 — Pradita University')"
+            <div onclick="openSingleLightbox('assets/WhatsApp Image 2026-12-09 at 13.14.02.jpg', 'Pemimpin Upacara PKKMB & Perayaan HUT Kemerdekaan RI 17 Agustus 2026 — Pradita University')"
                  class="w-full h-full min-h-[260px] sm:min-h-[320px] cursor-zoom-in relative group overflow-hidden">
               <img
-                src="assets/upacara.jpeg"
+                src="assets/WhatsApp Image 2026-12-09 at 13.14.02.jpg"
                 alt="Pemimpin Upacara PKKMB dan HUT RI 17 Agustus 2026 di Pradita University"
                 class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.02]"
               >
@@ -762,6 +765,18 @@
       </svg>
     `;
 
+    const TOWER_LOGO_SVG = `
+      <svg viewBox="0 0 120 120" class="w-16 h-16 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="12" y="12" width="96" height="96" rx="22" fill="#1e293b" stroke="#00c3ef" stroke-width="3"/>
+        <line x1="60" y1="22" x2="60" y2="98" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="4 4"/>
+        <rect x="22" y="82" width="28" height="9" rx="2" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+        <rect x="24" y="70" width="24" height="9" rx="2" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+        <rect x="18" y="56" width="24" height="9" rx="2" fill="#f87171" stroke="#ffffff" stroke-width="1"/>
+        <rect x="70" y="82" width="28" height="9" rx="2" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+        <rect x="72" y="70" width="24" height="9" rx="2" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+      </svg>
+    `;
+
     const WARGA_BANNER_SVG = `
       <svg viewBox="0 0 320 190" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <rect x="4" y="4" width="312" height="182" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
@@ -810,6 +825,44 @@
           { label: 'Tahun', value: '2026' }
         ],
         tech: ['HTML5 Semantik', 'CSS3 Native', 'JavaScript ES6', 'PHP 8 PDO', 'MySQL'],
+        materials: []
+      },
+      {
+        id: 'tower-builder',
+        category: 'game',
+        categoryLabel: 'GAME APP · PYTHON TURTLE',
+        coverClass: 'cover-pink',
+        coverBg: '#0d1926',
+        logoImg: '',
+        fallbackType: 'tower',
+        icon: '▣',
+        title: 'Tower Builder Multiplayer',
+        subtitle: 'Game Arcade Susun Menara 2 Pemain Bergantian (Turn-Based)',
+        shortDesc: 'Game arcade multiplayer lokal berbasis Python Turtle di mana Player 1 dan Player 2 saling bergantian menjatuhkan balok bergerak (tombol SPASI) untuk menyusun menara tertinggi, dilengkapi pengaturan kecepatan serta penyimpanan juara terakhir.',
+        longDesc: 'Tower Builder Multiplayer adalah game desktop arcade 2 pemain (local turn-based) yang dikembangkan menggunakan bahasa pemrograman Python dengan modul grafis standar Turtle.\n\nKedua pemain (Player 1 berwarna Merah di sisi kiri dan Player 2 berwarna Biru di sisi kanan) bermain secara bergantian untuk menjatuhkan balok yang bergerak horizontal menggunakan tombol SPASI. Setiap balok baru akan terpotong sesuai area yang sejajar dengan balok di bawahnya; pemain dengan tumpukan balok tertinggi hingga lebar balok habis akan keluar sebagai pemenang dan tercatat secara otomatis ke dalam file riwayat juara terakhir (last_winner.txt).',
+        screenshots: [
+          {
+            src: 'assets/Screenshot 2026-12-09 134801.png',
+            caption: 'Menu Utama Tower Builder Multiplayer & Indikator Juara Terakhir'
+          },
+          {
+            src: 'assets/Screenshot 2026-12-09 134817.png',
+            caption: 'Arena Gameplay 2 Pemain (Giliran Player 1 vs Player 2)'
+          }
+        ],
+        features: [
+          'Mode permainan 2 pemain bergantian (Turn-Based Split Arena: Player 1 Merah vs Player 2 Biru)',
+          'Mekanika pemotongan lebar balok otomatis (block trimming) berdasarkan presisi jatuhan tombol SPASI',
+          'Menu Pengaturan interaktif untuk menyesuaikan tingkat kecepatan balok dan target permainan',
+          'Penyimpanan otomatis rekor pemenang dan skor ke file lokal (last_winner.txt)'
+        ],
+        facts: [
+          { label: 'Kategori', value: 'Desktop Game App' },
+          { label: 'Bahasa', value: 'Python 3' },
+          { label: 'Library', value: 'Turtle Graphics & File I/O' },
+          { label: 'Mode', value: '2 Players (Turn-Based)' }
+        ],
+        tech: ['Python 3', 'Turtle Graphics', 'Game Loop', 'Collision & Trimming Logic', 'File I/O'],
         materials: []
       },
       {
@@ -864,7 +917,7 @@
         screenshots: [
           {
             src: 'assets/podcast-kewarganegaraan.jpg',
-            caption: 'Cuplikan Diskusi Podcast Kewarganegaraan'
+            caption: 'Cuplikan Diskusi Podcast Kewarganegaraan di Pradita University'
           }
         ],
         features: [
@@ -915,6 +968,15 @@
               </div>
             </div>
           `;
+        } else if (proj.fallbackType === 'tower') {
+          fallbackHtml = `
+            <div class="w-full h-full flex flex-col items-center justify-center p-4 z-10">
+              ${TOWER_LOGO_SVG}
+              <div class="font-display font-bold text-xs tracking-wider mt-2 text-white">
+                TOWER <span style="color:#00c3ef;">BUILDER</span>
+              </div>
+            </div>
+          `;
         } else {
           fallbackHtml = `<div style="display:none;" class="w-full h-full flex-col items-center justify-center p-4 z-10">
                ${RHYTHM_LOGO_SVG}
@@ -924,10 +986,11 @@
              </div>`;
         }
 
+        const isVectorCover = proj.fallbackType === 'queue' || proj.fallbackType === 'tower';
         const coverInner = proj.logoImg
           ? `<img src="${proj.logoImg}" alt="${proj.title}" class="w-full h-full object-cover z-10" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
              ${fallbackHtml}`
-          : (proj.fallbackType === 'queue'
+          : (isVectorCover
               ? fallbackHtml
               : `<span class="text-3xl mb-1.5 z-10">${proj.icon}</span>
                  <small class="text-[10px] font-bold tracking-widest uppercase opacity-85 z-10">${proj.categoryLabel}</small>`);
@@ -1135,11 +1198,11 @@
           <img src="${proj.logoImg}" alt="${proj.title}" class="w-full h-full object-cover z-10" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
           ${detailFallback}
         `;
-      } else if (proj.fallbackType === 'queue') {
+      } else if (proj.fallbackType === 'queue' || proj.fallbackType === 'tower') {
         coverBox.style.backgroundColor = proj.coverBg || '#121212';
         coverBox.style.borderColor = 'var(--line)';
         coverBox.className = 'rs-cover-art w-24 h-24 sm:w-28 sm:h-28 rounded-xl shrink-0 overflow-hidden border';
-        coverBox.innerHTML = QUEUE_LOGO_SVG;
+        coverBox.innerHTML = proj.fallbackType === 'queue' ? QUEUE_LOGO_SVG : TOWER_LOGO_SVG;
       } else {
         coverBox.style.backgroundColor = '';
         coverBox.style.borderColor = '';
